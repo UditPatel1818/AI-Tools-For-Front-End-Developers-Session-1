@@ -1,0 +1,124 @@
+
+<!-- PROMPT -->
+
+<!-- Generate a responsive navigation bar for a Myntra-style shopping website.
+
+Requirements:
+
+• Desktop layout:
+- Logo on the left
+- Navigation links (Home, Explore, Cart, Profile) in the center
+- Search box on the right
+
+• Mobile layout:
+- Hamburger menu
+- Logo in the center
+- Search icon and Cart icon
+- Navigation should become a collapsible menu
+
+Use HTML5 and CSS3 only.
+The design should be clean, responsive, and mobile-friendly. -->
+
+
+<!-- CODE -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myntra Navbar</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#fff;
+box-shadow:0 2px 5px rgba(0,0,0,.1);
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#ff3f6c;
+}
+
+.links{
+display:flex;
+gap:25px;
+}
+
+.links a{
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+.search input{
+padding:8px;
+width:220px;
+}
+
+.menu{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+@media(max-width:768px){
+
+nav{
+padding:15px 20px;
+}
+
+.links{
+display:none;
+}
+
+.search{
+display:none;
+}
+
+.menu{
+display:block;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="menu">☰</div>
+
+<div class="logo">MYNTRA</div>
+
+<div class="links">
+<a href="#">Home</a>
+<a href="#">Explore</a>
+<a href="#">Cart</a>
+<a href="#">Profile</a>
+</div>
+
+<div class="search">
+<input type="text" placeholder="Search">
+</div>
+
+</nav>
+
+</body>
+</html>
